@@ -1,0 +1,6 @@
+discord.py>=2.4,<3
+keyring>=25.6,<27
+Pillow>=11,<13
+yt-dlp[default]>=2025.1.0
+yt-dlp-ejs
+
