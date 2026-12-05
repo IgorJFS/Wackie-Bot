@@ -175,10 +175,11 @@ if (Test-Path $ConfigPath) {
     } catch { $config = @{} }
 }
 if (-not $config.ContainsKey("cookie_browser") -or ($config.cookie_browser -eq $null -and $Action -eq "Install")) {
-    $browser = Read-Host "Navegador para usar sua sessão (Edge, Chrome ou nenhum)"
+    $browser = Read-Host "Navegador para usar sua sessão (Firefox, Edge, Chrome ou nenhum)"
     switch ($browser.Trim().ToLowerInvariant()) {
         "edge" { $config.cookie_browser = "edge" }
         "chrome" { $config.cookie_browser = "chrome" }
+        "firefox" { $config.cookie_browser = "firefox" }
         default { $config.cookie_browser = $null }
     }
 }
