@@ -107,7 +107,7 @@ def make_ytdlp_options(output_dir: Path) -> dict:
         "overwrites": False,
     }
     browser = CONFIG.get("cookie_browser")
-    if browser in {"edge", "chrome"}:
+    if browser in {"edge", "chrome", "firefox"}:
         options["cookiesfrombrowser"] = (browser,)
     return options
 
