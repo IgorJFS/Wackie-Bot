@@ -18,7 +18,7 @@ Abra o PowerShell na pasta do projeto e execute:
 
     .\install.ps1
 
-O instalador prepara Python, FFmpeg, Deno e as bibliotecas do bot, pergunta se deve ler cookies do perfil Edge ou Chrome, solicita o token uma vez e guarda-o no Windows Credential Manager. O processo roda sem janela ao entrar na sua conta do Windows.
+O instalador prepara Python, FFmpeg, Deno e as bibliotecas do bot, pergunta se deve ler cookies do perfil Firefox, Edge ou Chrome, solicita o token uma vez e guarda-o no Windows Credential Manager. O processo roda sem janela ao entrar na sua conta do Windows.
 
 Após a instalação, o comando /wackie link:<url> aparece nos servidores onde o bot foi instalado. A primeira sincronização de comandos globais do Discord pode levar alguns minutos.
 
